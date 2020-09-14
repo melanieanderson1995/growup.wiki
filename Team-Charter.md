@@ -1,5 +1,3 @@
-# Team Charter
-
 ## Daily Structure/Schedule
 ### Working Hours
 * Flexible start time after stand-ups to make sure everything is covered
