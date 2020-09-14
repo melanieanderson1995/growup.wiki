@@ -1,2 +1,6 @@
-* Stretch goal: Reminders (appointments, meetings, etc)
-* Stretch goal: Building self-reflection aspect
+* Destroy account
+* Edit/update tasks
+* Personalise frequency of reminder
+* Graphical representation of progress (Plant growth)
+* Reminders (appointments, meetings, etc)
+* Building self-reflection aspect
