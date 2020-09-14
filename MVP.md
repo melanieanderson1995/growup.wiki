@@ -6,3 +6,4 @@
 * Reminders
 * Ability to mark something as completed
 * Ability to track/view progress (ticks/crosses, etc)
+* Deploy to Heroku
