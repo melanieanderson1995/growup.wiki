@@ -36,6 +36,7 @@
  ##Retro
 
 *Positive progress achieved during the day 
+
 *Improve communication between members 
 
 
