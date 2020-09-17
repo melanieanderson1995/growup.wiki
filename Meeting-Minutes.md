@@ -17,6 +17,25 @@
 * Team members independently reading learning about React
 * Retro 5:30 pm
 
+###Thursday 17/08 
+
+##Standup and Planning Session (am)
+
+*Emotional check-in 
+* Splitting up the group in pairs to set up the installation of React Native
+*Working in the implementation of "complete task" 
+
+## Planning Session (pm)
+
+*Team members discussed their progress  during the morning 
+* Split the members to work in pairs 
+* Mob to test the implementation of Jest test in the project 
+
+##Retro
+Positive progress achieved during the day 
+Improve communication between members 
+
+
 
 
 
