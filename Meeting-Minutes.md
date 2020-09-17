@@ -17,7 +17,7 @@
 * Team members independently reading learning about React
 * Retro 5:30 pm
 
- ###Thursday 17/08 
+ # ###Thursday 17/08 
 
  ##Standup and Planning Session (am)
 
