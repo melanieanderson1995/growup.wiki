@@ -19,10 +19,12 @@
 
 # # Thursday 17/08 
 
-  ## Standup and Planning Session (am)
+  ##  Standup and Planning Session (am)
 
 *Emotional check-in 
+
 * Splitting up the group in pairs to set up the installation of React Native
+
 *Working in the implementation of "complete task" 
 
 ## Planning Session (pm)
