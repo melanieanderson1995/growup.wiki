@@ -33,7 +33,7 @@
 * Split the members to work in pairs 
 * Mob to test the implementation of Jest test in the project 
 
- ##Retro
+##  Retro
 
 *Positive progress achieved during the day 
 
