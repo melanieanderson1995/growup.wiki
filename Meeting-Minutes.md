@@ -22,7 +22,6 @@
   ##  Standup and Planning Session (am)
 
 *Emotional check-in 
-
 * Splitting up the group in pairs to set up the installation of React Native
 
 *Working in the implementation of "complete task" 
@@ -36,8 +35,14 @@
 ##  Retro
 
 *Positive progress achieved during the day 
-
 *Improve communication between members 
+
+### Monday 21/09
+
+## Morning stand-up
+
+* Emotional check-in
+* Splitting pairs (routing - Paul/Lanie, testing - Patricia/Mark, Float - Matteo)
 
 
 
