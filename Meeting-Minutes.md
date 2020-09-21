@@ -1,4 +1,4 @@
-# ## Monday 14/09/20
+### Monday 14/09/20
 
 ## Project setup (am)
 
@@ -17,7 +17,7 @@
 * Team members independently reading learning about React
 * Retro 5:30 pm
 
-# # Thursday 17/08 
+### Thursday 17/08 
 
   ##  Standup and Planning Session (am)
 
@@ -36,6 +36,11 @@
 
 *Positive progress achieved during the day 
 *Improve communication between members 
+
+### Friday 18/09
+## Morning stand-up
+## Afternoon stand-up
+## Retro
 
 ### Monday 21/09
 
